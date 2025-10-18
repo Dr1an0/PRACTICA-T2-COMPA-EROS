@@ -1,0 +1,6 @@
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\C# BIBLIOTECA TIPO_BEBIDAS\Tipo_Bebidas\bin\Debug\Tipo_Bebidas.dll
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\C# BIBLIOTECA TIPO_BEBIDAS\Tipo_Bebidas\bin\Debug\Tipo_Bebidas.pdb
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\C# BIBLIOTECA TIPO_BEBIDAS\Tipo_Bebidas\obj\Debug\Tipo_Bebidas.csproj.AssemblyReference.cache
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\C# BIBLIOTECA TIPO_BEBIDAS\Tipo_Bebidas\obj\Debug\Tipo_Bebidas.csproj.CoreCompileInputs.cache
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\C# BIBLIOTECA TIPO_BEBIDAS\Tipo_Bebidas\obj\Debug\Tipo_Bebidas.dll
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\C# BIBLIOTECA TIPO_BEBIDAS\Tipo_Bebidas\obj\Debug\Tipo_Bebidas.pdb

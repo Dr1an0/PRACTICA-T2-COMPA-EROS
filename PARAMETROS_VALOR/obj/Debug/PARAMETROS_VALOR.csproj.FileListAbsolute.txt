@@ -1,0 +1,2 @@
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\PARAMETROS_VALOR\obj\Debug\PARAMETROS_VALOR.csproj.AssemblyReference.cache
+C:\Users\Adria\OneDrive\Escritorio\TRABAJOS FA_UPN\PRACTICA T2\PARAMETROS_VALOR\obj\Debug\PARAMETROS_VALOR.csproj.CoreCompileInputs.cache
